@@ -371,3 +371,5 @@ timestamp_utc,timestamp_eastern,date_est,time_est,day_of_week,direction,duration
 2026-08-25T03:35:07Z,2026-08-24T23:35:07-0400,2026-08-24,11:35 PM,Monday,chatham_to_brookline,6324,6820,149011,US-6 W and MA-3 N
 2026-08-25T04:21:16Z,2026-08-25T00:21:16-0400,2026-08-25,12:21 AM,Tuesday,brookline_to_chatham,6225,6647,142851,MA-3 S and US-6 E
 2026-08-25T04:21:16Z,2026-08-25T00:21:16-0400,2026-08-25,12:21 AM,Tuesday,chatham_to_brookline,6350,6820,149011,US-6 W and MA-3 N
+2026-08-25T05:00:48Z,2026-08-25T01:00:48-0400,2026-08-25,01:00 AM,Tuesday,brookline_to_chatham,6178,6647,142851,MA-3 S and US-6 E
+2026-08-25T05:00:48Z,2026-08-25T01:00:48-0400,2026-08-25,01:00 AM,Tuesday,chatham_to_brookline,6269,6820,149011,US-6 W and MA-3 N
